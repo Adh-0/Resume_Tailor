@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=42"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "resume-tailor-backend"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.111.0",
+    "uvicorn[standard]>=0.29.0",
+    "sqlmodel>=0.0.19",
+    "aiosqlite>=0.20.0",
+    "pydantic-settings>=2.2.0",
+    "pdfplumber>=0.11.0",
+    "langgraph>=0.2.0",
+    "langchain-core>=0.2.0",
+    "langchain-ollama>=0.1.0",
+    "langchain-groq>=0.1.0",
+    "langchain-google-genai>=1.0.0",
+    "python-multipart>=0.0.9",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["app*"]
